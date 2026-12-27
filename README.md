@@ -23,7 +23,7 @@ The initial focus is on students at Graphic Era Hill University (GEHU) and Graph
 
 - Frontend: React.js, HTML, CSS, JavaScript
 - Backend: Node.js, Express.js
-- Database: MongoDB
+- Database: PostgreSQL
 - AI Integration: Gemini API
 - Version Control: Git and GitHub
 
